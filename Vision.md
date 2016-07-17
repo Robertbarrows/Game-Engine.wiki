@@ -7,4 +7,5 @@ Both Engines will comprise of the following sub Engines:
 * Artificial Intelligence
 * Rendering
 * Networking
+ * Will use Kryonet for network part of the engine
 
