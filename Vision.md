@@ -1,7 +1,7 @@
 # Vision
 
 This Engine will support both 2D and 3D games.  
-Both Engines will comprise of the following sub Engines:
+The Engine will comprise of the following sub Engines:
 * Physics/Mathematics
 * Input/Output
 * Artificial Intelligence
