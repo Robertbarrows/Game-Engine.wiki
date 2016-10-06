@@ -1,6 +1,6 @@
 # Vision
 
-This Engine will be able to have a 2D Engine or 3D Engine option.  
+This Engine will support both 2D and 3D games.  
 Both Engines will comprise of the following sub Engines:
 * Physics/Mathematics
 * Input/Output
@@ -8,4 +8,5 @@ Both Engines will comprise of the following sub Engines:
 * Rendering
 * Networking
  * Will use Kryonet for network part of the engine
+* JUnit Testing suites 
 
